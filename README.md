@@ -1,9 +1,9 @@
-<img src="logo.svg" width="96" alt="Wage Diary logo">
+<img src="logo.png" width="96" alt="AttendPro logo">
 
-# Wage Diary: downloads
+# AttendPro: downloads
 
-Offline attendance, overtime and salary diary. No login; your data stays on your phone (internet is used only when you tap "Check for update").
-(Earlier test versions were called "Mehnat Diary": same app, install the new one over it and your data stays.)
+Offline attendance, overtime and salary diary. No login; your data stays on your phone (internet is used only for "Check for update"; optional auto attendance uses your location on the phone).
+(Earlier versions were called "Mehnat Diary" and "Wage Diary": same app, install the new one over it and your data stays.)
 
 **First install:** open [Releases](../../releases/latest), download the `.apk`, open it on your phone, allow "install from this source" once.
 
