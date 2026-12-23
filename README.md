@@ -3,6 +3,7 @@
 # AttendPro: downloads
 
 Offline attendance, overtime and salary diary. No login; your data stays on your phone (internet is used only when you tap "Check for update").
+Auto attendance (off until you turn it on for a job) uses your phone's location through Google Play services. The app saves only the work place you set, on your phone.
 (Earlier versions were called "Wage Diary" and "Mehnat Diary": same app, install the new one over it and your data stays.)
 
 **First install:** open [Releases](../../releases/latest), download the `.apk`, open it on your phone, allow "install from this source" once.
